@@ -1,0 +1,64 @@
+services:
+
+  # ----------------------------------------------------------------
+  # アプリ（React ビルド + Gemini プロキシサーバー）
+  # ----------------------------------------------------------------
+  app:
+    build:
+      context: .
+      args:
+        VITE_LLM_PROVIDER:    ${VITE_LLM_PROVIDER:-gemini}
+        VITE_GEMINI_ENDPOINT: ${VITE_GEMINI_ENDPOINT:-/api/llm}
+        VITE_GEMINI_MODEL:    ${VITE_GEMINI_MODEL:-gemini-2.0-flash}
+        VITE_OLLAMA_ENDPOINT: ${VITE_OLLAMA_ENDPOINT:-http://localhost:11434}
+        VITE_OLLAMA_MODEL:    ${VITE_OLLAMA_MODEL:-qwen2.5:7b}
+    restart: unless-stopped
+    expose:
+      - "3000"
+    environment:
+      GEMINI_API_KEY: ${GEMINI_API_KEY}
+      PORT: 3000
+    env_file:
+      - path: .env
+        required: false
+
+  # ----------------------------------------------------------------
+  # nginx（SSL終端 + リバースプロキシ）
+  # ----------------------------------------------------------------
+  nginx:
+    image: nginx:alpine
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - /etc/letsencrypt:/etc/letsencrypt:ro      # ホストの certbot 証明書を参照
+      - certbot_webroot:/var/www/certbot:ro        # ACME チャレンジ用
+    depends_on:
+      - app
+
+  # ----------------------------------------------------------------
+  # certbot（初回証明書取得・更新用）
+  # 通常は profiles: [certbot] で起動しないが、
+  # 以下のコマンドで手動実行する:
+  #   docker compose run --rm certbot
+  # ----------------------------------------------------------------
+  certbot:
+    image: certbot/certbot:latest
+    volumes:
+      - /etc/letsencrypt:/etc/letsencrypt
+      - certbot_webroot:/var/www/certbot
+    # .env の DOMAIN と CERTBOT_EMAIL を参照
+    command: >
+      certonly --webroot
+      --webroot-path=/var/www/certbot
+      --email ${CERTBOT_EMAIL}
+      --agree-tos
+      --no-eff-email
+      -d ${DOMAIN}
+    profiles:
+      - certbot   # 通常起動では除外。docker compose run --rm certbot で実行
+
+volumes:
+  certbot_webroot:

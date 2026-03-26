@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+<defs>
+  <!-- Backgrounds -->
+  <radialGradient id="bg" cx="960" cy="540" r="900" gradientUnits="userSpaceOnUse">
+    <stop offset="0%"   stop-color="#0e0e3c"/>
+    <stop offset="38%"  stop-color="#07071e"/>
+    <stop offset="100%" stop-color="#020209"/>
+  </radialGradient>
+  <radialGradient id="aura" cx="960" cy="540" r="520" gradientUnits="userSpaceOnUse">
+    <stop offset="0%"   stop-color="#1a0e50" stop-opacity="0.7"/>
+    <stop offset="55%"  stop-color="#090630" stop-opacity="0.3"/>
+    <stop offset="100%" stop-color="#000010" stop-opacity="0"/>
+  </radialGradient>
+
+  <!-- Center orb -->
+  <radialGradient id="orb" cx="935" cy="516" r="58" gradientUnits="userSpaceOnUse">
+    <stop offset="0%"   stop-color="#fff8e0"/>
+    <stop offset="18%"  stop-color="#ffe090"/>
+    <stop offset="48%"  stop-color="#cc8800"/>
+    <stop offset="78%"  stop-color="#553300"/>
+    <stop offset="100%" stop-color="#1a0800"/>
+  </radialGradient>
+  <radialGradient id="orbHalo" cx="960" cy="540" r="120" gradientUnits="userSpaceOnUse">
+    <stop offset="0%"   stop-color="#cc7700" stop-opacity="0.55"/>
+    <stop offset="50%"  stop-color="#883300" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#000"    stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="outerHalo" cx="960" cy="540" r="520" gradientUnits="userSpaceOnUse">
+    <stop offset="0%"   stop-color="#1a0e50" stop-opacity="0"/>
+    <stop offset="72%"  stop-color="#1a0e50" stop-opacity="0"/>
+    <stop offset="85%"  stop-color="#2244aa" stop-opacity="0.10"/>
+    <stop offset="100%" stop-color="#000010" stop-opacity="0"/>
+  </radialGradient>
+
+  <!-- Diagonal grid patterns -->
+  <pattern id="dg1" patternUnits="userSpaceOnUse" width="72" height="72" patternTransform="rotate(-45)">
+    <line x1="0" y1="36" x2="72" y2="36" stroke="#18183a" stroke-width="0.5"/>
+  </pattern>
+  <pattern id="dg2" patternUnits="userSpaceOnUse" width="72" height="72" patternTransform="rotate(45)">
+    <line x1="0" y1="36" x2="72" y2="36" stroke="#18183a" stroke-width="0.5"/>
+  </pattern>
+
+  <!-- Filters -->
+  <filter id="g3"  x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="3"  result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="g8"  x="-100%" y="-100%" width="300%" height="300%">
+    <feGaussianBlur stdDeviation="8"  result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="b20" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="20"/></filter>
+  <filter id="b40" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="40"/></filter>
+  <filter id="b60" x="-150%" y="-150%" width="400%" height="400%"><feGaussianBlur stdDeviation="60"/></filter>
+</defs>
+
+<!-- ════════ BACKGROUND ════════ -->
+<rect width="1920" height="1080" fill="url(#bg)"/>
+<circle cx="960" cy="540" r="560" fill="url(#aura)"/>
+<rect width="1920" height="1080" fill="url(#dg1)" opacity="0.22"/>
+<rect width="1920" height="1080" fill="url(#dg2)" opacity="0.22"/>
+
+<!-- ════════ STARS ════════ -->
+<!-- Distant (dim, tiny) -->
+<g fill="white" opacity="1">
+  <circle cx="88"  cy="72"  r="0.7" opacity="0.35"/>
+  <circle cx="234" cy="38"  r="0.9" opacity="0.42"/>
+  <circle cx="412" cy="115" r="0.8" opacity="0.38"/>
+  <circle cx="588" cy="28"  r="0.6" opacity="0.30"/>
+  <circle cx="740" cy="85"  r="1.0" opacity="0.46"/>
+  <circle cx="910" cy="22"  r="0.7" opacity="0.33"/>
+  <circle cx="1075" cy="58" r="0.9" opacity="0.41"/>
+  <circle cx="1290" cy="35" r="0.8" opacity="0.38"/>
+  <circle cx="1445" cy="88" r="0.7" opacity="0.34"/>
+  <circle cx="1630" cy="18" r="1.0" opacity="0.45"/>
+  <circle cx="1800" cy="65" r="0.8" opacity="0.38"/>
+  <circle cx="1875" cy="130" r="0.6" opacity="0.30"/>
+  <circle cx="42"  cy="215" r="0.8" opacity="0.36"/>
+  <circle cx="108" cy="420" r="1.0" opacity="0.44"/>
+  <circle cx="28"  cy="620" r="0.7" opacity="0.31"/>
+  <circle cx="75"  cy="810" r="0.9" opacity="0.40"/>
+  <circle cx="145" cy="975" r="0.8" opacity="0.36"/>
+  <circle cx="1840" cy="210" r="0.8" opacity="0.36"/>
+  <circle cx="1895" cy="440" r="0.9" opacity="0.42"/>
+  <circle cx="1855" cy="660" r="0.7" opacity="0.32"/>
+  <circle cx="1880" cy="860" r="0.9" opacity="0.40"/>
+  <circle cx="1835" cy="1010" r="0.8" opacity="0.36"/>
+  <circle cx="210" cy="1045" r="0.7" opacity="0.32"/>
+  <circle cx="490" cy="1058" r="0.8" opacity="0.36"/>
+  <circle cx="730" cy="1038" r="0.6" opacity="0.29"/>
+  <circle cx="1015" cy="1065" r="0.9" opacity="0.42"/>
+  <circle cx="1240" cy="1042" r="0.7" opacity="0.33"/>
+  <circle cx="1510" cy="1055" r="0.8" opacity="0.37"/>
+  <circle cx="1745" cy="1032" r="0.6" opacity="0.30"/>
+  <circle cx="330" cy="178" r="0.9" opacity="0.40"/>
+  <circle cx="178" cy="365" r="1.0" opacity="0.45"/>
+  <circle cx="265" cy="760" r="0.9" opacity="0.41"/>
+  <circle cx="190" cy="910" r="0.8" opacity="0.37"/>
+  <circle cx="1655" cy="165" r="0.9" opacity="0.40"/>
+  <circle cx="1720" cy="390" r="1.0" opacity="0.44"/>
+  <circle cx="1760" cy="620" r="0.8" opacity="0.38"/>
+  <circle cx="1685" cy="870" r="0.9" opacity="0.41"/>
+  <circle cx="1745" cy="950" r="0.8" opacity="0.36"/>
+</g>
+<!-- Medium stars -->
+<g fill="white">
+  <circle cx="155" cy="142" r="1.3" opacity="0.55"/>
+  <circle cx="385" cy="205" r="1.1" opacity="0.50"/>
+  <circle cx="290" cy="680" r="1.2" opacity="0.52"/>
+  <circle cx="1580" cy="135" r="1.2" opacity="0.53"/>
+  <circle cx="1780" cy="320" r="1.1" opacity="0.50"/>
+  <circle cx="1660" cy="730" r="1.2" opacity="0.52"/>
+</g>
+<!-- Bright stars (glowing) -->
+<g filter="url(#g3)">
+  <circle cx="72"   cy="125"  r="1.8" fill="white"   opacity="0.82"/>
+  <circle cx="310"  cy="68"   r="2.0" fill="#ffe0a0"  opacity="0.86"/>
+  <circle cx="1570" cy="95"   r="1.9" fill="white"    opacity="0.80"/>
+  <circle cx="1850" cy="175"  r="2.1" fill="#d0daff"  opacity="0.84"/>
+  <circle cx="55"   cy="690"  r="1.7" fill="white"    opacity="0.76"/>
+  <circle cx="1905" cy="760"  r="1.9" fill="#ffe0a0"  opacity="0.82"/>
+  <circle cx="175"  cy="1008" r="1.8" fill="white"    opacity="0.74"/>
+  <circle cx="1730" cy="1015" r="2.0" fill="#d0daff"  opacity="0.80"/>
+  <circle cx="242"  cy="310"  r="2.4" fill="#fff0c0"  opacity="0.72"/>
+  <circle cx="1690" cy="285"  r="2.2" fill="white"    opacity="0.68"/>
+  <circle cx="215"  cy="780"  r="2.3" fill="#d8e8ff"  opacity="0.70"/>
+  <circle cx="1710" cy="820"  r="2.4" fill="#fff0c0"  opacity="0.74"/>
+</g>
+
+<!-- ════════ OUTER HALO (blurred rings for atmosphere) ════════ -->
+<circle cx="960" cy="540" r="490" fill="none" stroke="#3366ee" stroke-width="80"  opacity="0.04" filter="url(#b40)"/>
+<circle cx="960" cy="540" r="490" fill="none" stroke="#5588ff" stroke-width="4"   opacity="0.07" filter="url(#b20)"/>
+<circle cx="960" cy="540" r="490" fill="url(#outerHalo)"/>
+
+<!-- ════════ OUTER RING SYSTEM (r≈490) ════════ -->
+<circle cx="960" cy="540" r="500" fill="none" stroke="#14143a" stroke-width="0.8" opacity="0.50"/>
+<circle cx="960" cy="540" r="492" fill="none" stroke="#22226a" stroke-width="1.2" opacity="0.65"/>
+<circle cx="960" cy="540" r="486" fill="none" stroke="#0e0e2a" stroke-width="0.8" opacity="0.45"/>
+<!-- Outer tick marks — major (8×45°) -->
+<g transform="translate(960,540)" stroke="#a07800" stroke-width="1.8" opacity="0.65">
+  <g transform="rotate(0)"  ><line x1="0" y1="-474" x2="0" y2="-500"/></g>
+  <g transform="rotate(45)" ><line x1="0" y1="-474" x2="0" y2="-500"/></g>
+  <g transform="rotate(90)" ><line x1="0" y1="-474" x2="0" y2="-500"/></g>
+  <g transform="rotate(135)"><line x1="0" y1="-474" x2="0" y2="-500"/></g>
+  <g transform="rotate(180)"><line x1="0" y1="-474" x2="0" y2="-500"/></g>
+  <g transform="rotate(225)"><line x1="0" y1="-474" x2="0" y2="-500"/></g>
+  <g transform="rotate(270)"><line x1="0" y1="-474" x2="0" y2="-500"/></g>
+  <g transform="rotate(315)"><line x1="0" y1="-474" x2="0" y2="-500"/></g>
+</g>
+<!-- Outer tick marks — minor (16×22.5°) -->
+<g transform="translate(960,540)" stroke="#3a2600" stroke-width="0.9" opacity="0.45">
+  <g transform="rotate(22.5)" ><line x1="0" y1="-483" x2="0" y2="-493"/></g>
+  <g transform="rotate(67.5)" ><line x1="0" y1="-483" x2="0" y2="-493"/></g>
+  <g transform="rotate(112.5)"><line x1="0" y1="-483" x2="0" y2="-493"/></g>
+  <g transform="rotate(157.5)"><line x1="0" y1="-483" x2="0" y2="-493"/></g>
+  <g transform="rotate(202.5)"><line x1="0" y1="-483" x2="0" y2="-493"/></g>
+  <g transform="rotate(247.5)"><line x1="0" y1="-483" x2="0" y2="-493"/></g>
+  <g transform="rotate(292.5)"><line x1="0" y1="-483" x2="0" y2="-493"/></g>
+  <g transform="rotate(337.5)"><line x1="0" y1="-483" x2="0" y2="-493"/></g>
+</g>
+<!-- Accent dots between major ticks -->
+<g transform="translate(960,540)" fill="#503000" opacity="0.50">
+  <g transform="rotate(22.5)" ><circle cx="0" cy="-492" r="2"/></g>
+  <g transform="rotate(67.5)" ><circle cx="0" cy="-492" r="2"/></g>
+  <g transform="rotate(112.5)"><circle cx="0" cy="-492" r="2"/></g>
+  <g transform="rotate(157.5)"><circle cx="0" cy="-492" r="2"/></g>
+  <g transform="rotate(202.5)"><circle cx="0" cy="-492" r="2"/></g>
+  <g transform="rotate(247.5)"><circle cx="0" cy="-492" r="2"/></g>
+  <g transform="rotate(292.5)"><circle cx="0" cy="-492" r="2"/></g>
+  <g transform="rotate(337.5)"><circle cx="0" cy="-492" r="2"/></g>
+</g>
+
+<!-- Secondary circle -->
+<circle cx="960" cy="540" r="460" fill="none" stroke="#181848" stroke-width="0.8" opacity="0.55" stroke-dasharray="5 8"/>
+
+<!-- ════════ EIGHT-POINTED STAR at r=380 (two overlapping squares) ════════ -->
+<!-- Square 1 — axis-aligned: N(960,160) E(1340,540) S(960,920) W(580,540) -->
+<polygon points="960,160 1340,540 960,920 580,540"
+  fill="none" stroke="#7a5400" stroke-width="1.2" opacity="0.48"/>
+<!-- Square 2 — 45°-rotated: NE(1229,271) SE(1229,809) SW(691,809) NW(691,271) -->
+<polygon points="1229,271 1229,809 691,809 691,271"
+  fill="none" stroke="#7a5400" stroke-width="1.2" opacity="0.48"/>
+<!-- Glow layer -->
+<polygon points="960,160 1340,540 960,920 580,540"
+  fill="none" stroke="#ddaa00" stroke-width="1.0" opacity="0.18" filter="url(#g8)"/>
+<polygon points="1229,271 1229,809 691,809 691,271"
+  fill="none" stroke="#ddaa00" stroke-width="1.0" opacity="0.18" filter="url(#g8)"/>
+
+<!-- ════════ MAIN RING (r=380) ════════ -->
+<circle cx="960" cy="540" r="384" fill="none" stroke="#1e0e00" stroke-width="2.0" opacity="0.50"/>
+<circle cx="960" cy="540" r="380" fill="none" stroke="#8a6200" stroke-width="1.2" opacity="0.45"/>
+<circle cx="960" cy="540" r="376" fill="none" stroke="#1e0e00" stroke-width="2.0" opacity="0.50"/>
+
+<!-- ════════ HEXAGRAM at r=220 ════════ -->
+<!-- Triangle ▲: top(960,320) BL(769,650) BR(1151,650) -->
+<polygon points="960,320 1151,650 769,650"
+  fill="none" stroke="#5a2e00" stroke-width="1.1" opacity="0.44"/>
+<!-- Triangle ▼: bottom(960,760) TR(1151,430) TL(769,430) -->
+<polygon points="960,760 1151,430 769,430"
+  fill="none" stroke="#5a2e00" stroke-width="1.1" opacity="0.44"/>
+<!-- Glow layer -->
+<polygon points="960,320 1151,650 769,650"
+  fill="none" stroke="#aa6600" stroke-width="0.8" opacity="0.18" filter="url(#g8)"/>
+<polygon points="960,760 1151,430 769,430"
+  fill="none" stroke="#aa6600" stroke-width="0.8" opacity="0.18" filter="url(#g8)"/>
+
+<!-- ════════ INNER RING (r=280) ════════ -->
+<circle cx="960" cy="540" r="283" fill="none" stroke="#160c00" stroke-width="2.0" opacity="0.52"/>
+<circle cx="960" cy="540" r="280" fill="none" stroke="#7a5800" stroke-width="1.0" opacity="0.42"/>
+<circle cx="960" cy="540" r="277" fill="none" stroke="#160c00" stroke-width="2.0" opacity="0.52"/>
+<!-- Inner ticks -->
+<g transform="translate(960,540)" stroke="#5a3800" stroke-width="1.5" opacity="0.52">
+  <g transform="rotate(0)"  ><line x1="0" y1="-268" x2="0" y2="-283"/></g>
+  <g transform="rotate(45)" ><line x1="0" y1="-268" x2="0" y2="-283"/></g>
+  <g transform="rotate(90)" ><line x1="0" y1="-268" x2="0" y2="-283"/></g>
+  <g transform="rotate(135)"><line x1="0" y1="-268" x2="0" y2="-283"/></g>
+  <g transform="rotate(180)"><line x1="0" y1="-268" x2="0" y2="-283"/></g>
+  <g transform="rotate(225)"><line x1="0" y1="-268" x2="0" y2="-283"/></g>
+  <g transform="rotate(270)"><line x1="0" y1="-268" x2="0" y2="-283"/></g>
+  <g transform="rotate(315)"><line x1="0" y1="-268" x2="0" y2="-283"/></g>
+</g>
+<g transform="translate(960,540)" stroke="#2a1800" stroke-width="0.8" opacity="0.38">
+  <g transform="rotate(22.5)" ><line x1="0" y1="-273" x2="0" y2="-280"/></g>
+  <g transform="rotate(67.5)" ><line x1="0" y1="-273" x2="0" y2="-280"/></g>
+  <g transform="rotate(112.5)"><line x1="0" y1="-273" x2="0" y2="-280"/></g>
+  <g transform="rotate(157.5)"><line x1="0" y1="-273" x2="0" y2="-280"/></g>
+  <g transform="rotate(202.5)"><line x1="0" y1="-273" x2="0" y2="-280"/></g>
+  <g transform="rotate(247.5)"><line x1="0" y1="-273" x2="0" y2="-280"/></g>
+  <g transform="rotate(292.5)"><line x1="0" y1="-273" x2="0" y2="-280"/></g>
+  <g transform="rotate(337.5)"><line x1="0" y1="-273" x2="0" y2="-280"/></g>
+</g>
+
+<!-- ════════ RADIAL SPOKES (r=68 → r=472) ════════ -->
+<g transform="translate(960,540)" stroke="#2e1e00" stroke-width="0.7" opacity="0.28">
+  <g transform="rotate(0)"  ><line x1="0" y1="-70" x2="0" y2="-470"/></g>
+  <g transform="rotate(45)" ><line x1="0" y1="-70" x2="0" y2="-470"/></g>
+  <g transform="rotate(90)" ><line x1="0" y1="-70" x2="0" y2="-470"/></g>
+  <g transform="rotate(135)"><line x1="0" y1="-70" x2="0" y2="-470"/></g>
+  <g transform="rotate(180)"><line x1="0" y1="-70" x2="0" y2="-470"/></g>
+  <g transform="rotate(225)"><line x1="0" y1="-70" x2="0" y2="-470"/></g>
+  <g transform="rotate(270)"><line x1="0" y1="-70" x2="0" y2="-470"/></g>
+  <g transform="rotate(315)"><line x1="0" y1="-70" x2="0" y2="-470"/></g>
+</g>
+<!-- Energy glow on cardinal spokes -->
+<g transform="translate(960,540)" opacity="0.12" filter="url(#g8)">
+  <line x1="0" y1="-472" x2="0"    y2="472"  stroke="#dd9900" stroke-width="1.5"/>
+  <line x1="-472" y1="0" x2="472"  y2="0"    stroke="#dd9900" stroke-width="1.5"/>
+  <line x1="-334" y1="-334" x2="334" y2="334" stroke="#dd9900" stroke-width="1.0"/>
+  <line x1="334"  y1="-334" x2="-334" y2="334" stroke="#dd9900" stroke-width="1.0"/>
+</g>
+
+<!-- ════════ MIDDLE RING (r=200) ════════ -->
+<circle cx="960" cy="540" r="202" fill="none" stroke="#120a00" stroke-width="1.5" opacity="0.50"/>
+<circle cx="960" cy="540" r="200" fill="none" stroke="#6a4a00" stroke-width="0.8" opacity="0.40"/>
+
+<!-- ════════ INNER RING (r=130) ════════ -->
+<circle cx="960" cy="540" r="133" fill="none" stroke="#180c00" stroke-width="2.2" opacity="0.58"/>
+<circle cx="960" cy="540" r="130" fill="none" stroke="#906000" stroke-width="1.4" opacity="0.52"/>
+<circle cx="960" cy="540" r="127" fill="none" stroke="#180c00" stroke-width="2.2" opacity="0.58"/>
+
+<!-- Small inner circle -->
+<circle cx="960" cy="540" r="82"  fill="none" stroke="#2a1a00" stroke-width="1.0" opacity="0.45" stroke-dasharray="4 6"/>
+
+<!-- ════════ INNER DIAMOND at r=90 ════════ -->
+<polygon points="960,450 1050,540 960,630 870,540"
+  fill="none" stroke="#906000" stroke-width="1.4" opacity="0.58"/>
+<polygon points="960,450 1050,540 960,630 870,540"
+  fill="none" stroke="#ffcc44" stroke-width="0.7" opacity="0.22" filter="url(#g3)"/>
+
+<!-- ════════ CENTRAL GLOW ════════ -->
+<circle cx="960" cy="540" r="140" fill="url(#orbHalo)" filter="url(#b20)" opacity="0.65"/>
+<circle cx="960" cy="540" r="60"  fill="#1a0800"   opacity="0.55" filter="url(#b20)"/>
+<!-- Ambient pulse (very soft outer glow) -->
+<circle cx="960" cy="540" r="300" fill="none" stroke="#cc6600" stroke-width="30" opacity="0.04" filter="url(#b60)"/>
+
+<!-- ════════ CENTRAL ORB ════════ -->
+<!-- Outer ring of orb -->
+<circle cx="960" cy="540" r="58"  fill="none" stroke="#220e00" stroke-width="3.5" opacity="0.65"/>
+<circle cx="960" cy="540" r="55"  fill="none" stroke="#ffd700" stroke-width="1.5" opacity="0.72"/>
+<!-- Orb body -->
+<circle cx="960" cy="540" r="52"  fill="url(#orb)"/>
+<!-- Inner ring -->
+<circle cx="960" cy="540" r="38"  fill="none" stroke="#cc7700" stroke-width="0.9" opacity="0.62"/>
+<!-- Cross lines -->
+<line x1="906" y1="540" x2="1014" y2="540" stroke="#ffe8a0" stroke-width="0.8" opacity="0.55"/>
+<line x1="960" y1="486" x2="960"  y2="594" stroke="#ffe8a0" stroke-width="0.8" opacity="0.55"/>
+<!-- Specular highlight -->
+<ellipse cx="946" cy="522" rx="13" ry="9" fill="white" opacity="0.28"/>
+<!-- Glow rings -->
+<circle cx="960" cy="540" r="60"  fill="none" stroke="#ffaa00" stroke-width="4"   opacity="0.14" filter="url(#g8)"/>
+<circle cx="960" cy="540" r="72"  fill="none" stroke="#ff8800" stroke-width="2.5" opacity="0.08" filter="url(#g8)"/>
+
+<!-- ════════ CORNER ORNAMENTS ════════ -->
+<!-- Top-left -->
+<g transform="translate(148,98)" stroke="#3a2200" fill="none" opacity="0.52">
+  <circle cx="0" cy="0" r="30" stroke-width="1.0"/>
+  <circle cx="0" cy="0" r="23" stroke-width="0.7"/>
+  <line x1="-22" y1="0"  x2="22"  y2="0"  stroke-width="0.9"/>
+  <line x1="0"   y1="-22" x2="0"  y2="22"  stroke-width="0.9"/>
+  <polygon points="0,-16 16,16 -16,16" stroke-width="0.8"/>
+</g>
+<!-- Top-right -->
+<g transform="translate(1772,98)" stroke="#3a2200" fill="none" opacity="0.52">
+  <circle cx="0" cy="0" r="30" stroke-width="1.0"/>
+  <circle cx="0" cy="0" r="23" stroke-width="0.7"/>
+  <line x1="-22" y1="0"  x2="22"  y2="0"  stroke-width="0.9"/>
+  <line x1="0"   y1="-22" x2="0"  y2="22"  stroke-width="0.9"/>
+  <polygon points="0,-16 16,16 -16,16" stroke-width="0.8"/>
+</g>
+<!-- Bottom-left -->
+<g transform="translate(148,982)" stroke="#3a2200" fill="none" opacity="0.52">
+  <circle cx="0" cy="0" r="30" stroke-width="1.0"/>
+  <circle cx="0" cy="0" r="23" stroke-width="0.7"/>
+  <line x1="-22" y1="0"  x2="22"  y2="0"  stroke-width="0.9"/>
+  <line x1="0"   y1="-22" x2="0"  y2="22"  stroke-width="0.9"/>
+  <polygon points="0,16 16,-16 -16,-16" stroke-width="0.8"/>
+</g>
+<!-- Bottom-right -->
+<g transform="translate(1772,982)" stroke="#3a2200" fill="none" opacity="0.52">
+  <circle cx="0" cy="0" r="30" stroke-width="1.0"/>
+  <circle cx="0" cy="0" r="23" stroke-width="0.7"/>
+  <line x1="-22" y1="0"  x2="22"  y2="0"  stroke-width="0.9"/>
+  <line x1="0"   y1="-22" x2="0"  y2="22"  stroke-width="0.9"/>
+  <polygon points="0,16 16,-16 -16,-16" stroke-width="0.8"/>
+</g>
+
+<!-- ════════ BORDER FRAME ════════ -->
+<rect x="18" y="18" width="1884" height="1044" rx="10"
+  fill="none" stroke="#1e1440" stroke-width="2.0" opacity="0.55"/>
+<rect x="24" y="24" width="1872" height="1032" rx="7"
+  fill="none" stroke="#0c0a20" stroke-width="1.0" opacity="0.40"/>
+
+</svg>
