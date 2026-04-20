@@ -1,0 +1,57 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: 'Noto Sans JP', 'Helvetica Neue', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: dark;
+  color: #ede0c4;
+  background-color: transparent;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+
+  --gold: #c8922a;
+  --gold-light: #f0c060;
+  --gold-glow: rgba(200, 146, 42, 0.4);
+  --gold-border: rgba(200, 146, 42, 0.25);
+  --crimson: #c0294a;
+  --emerald: #00c866;
+  --cobalt: #2255cc;
+  --bg-deep: rgba(4, 4, 14, 0.90);
+  --bg-card: rgba(10, 10, 28, 0.68);
+  --bg-panel: rgba(5, 5, 16, 0.88);
+  --border-subtle: rgba(255, 255, 255, 0.07);
+  --text-primary: #ede0c4;
+  --text-dim: rgba(237, 224, 196, 0.3);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-image: url('/ygo-background.svg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+#root {
+  width: 100%;
+}
+
+button {
+  font-family: inherit;
+}
+
+input, select {
+  font-family: inherit;
+  outline: none;
+}
+
+input:focus, select:focus {
+  border-color: #4488ff !important;
+}
